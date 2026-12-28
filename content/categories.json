@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-50e9ba",
+      "name": "Wineries",
+      "slug": "wineries"
+    },
+    {
+      "id": "c-362037",
+      "name": "Agriculture",
+      "slug": "agriculture"
+    },
+    {
+      "id": "c-bc9e10",
+      "name": "Restaurants",
+      "slug": "restaurants"
+    },
+    {
+      "id": "c-e34939",
+      "name": "Businesses",
+      "slug": "businesses"
+    },
+    {
+      "id": "c-3e31c3",
+      "name": "Estates & Trusts",
+      "slug": "estates-trusts"
+    }
+  ]
+}
