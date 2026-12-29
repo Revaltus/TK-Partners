@@ -1,14 +1,13 @@
 ---
-title: "Year-End Owner Meeting Agenda"
+title: "An agenda for the January meeting all business partners should have"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
-date: 2026-12-28
 content_type: blog
 author: "Kristal Hassler, CPA"
 excerpt: "One structured January meeting can help you review last year, set measurable targets, talk through owner pay, and plan major purchases before busy season arrives. Here is a simple agenda."
 image: winery-owners-planning-meeting-barrel-room.jpg
 image_alt: "Two business owners and an accountant reviewing reports together at a conference table"
 tags: ["Business planning", "Owner compensation", "Year-end planning", "Tax planning"]
-categories: [c-50e9ba, c-e34939]
+categories: [c-e34939]
 meta_title: "Year-End Owner Meeting Agenda | TK Partners"
 meta_description: "A simple year-end business owner meeting agenda: review last year, set measurable targets, discuss owner pay and distributions, and leave with an action list."
 target_keyword: "year-end business owner meeting"
@@ -17,6 +16,7 @@ canonical_url: https://tkpartners.com/resources/the-meeting-business-owners-must
 schema_markup: "FAQPage"
 answer_block: "A year-end business owner meeting is a 90 minute to two hour session in January where owners and their CPA review last year's results, set measurable targets, discuss owner pay and distributions, and plan major purchases. It should end with a written action list that names an owner and a due date for every item."
 faq_block: [{"question":"How long should a year-end business owner meeting take?","answer":"Plan on 90 minutes to two hours. That leaves about 30 minutes for last year's results, 30 for targets, 30 for owner pay and major purchases, and 10 for the action list. If you have several partners or an entity change on the table, a second session can keep the conversation relaxed and thorough."},{"question":"Who should attend an annual business planning meeting?","answer":"Every owner and partner, your CPA, and any manager who influences spending. Keeping the group small helps the money conversation stay focused, while making sure the people who will carry out each decision hear it made. Anyone not at the table can receive the written action list afterward."},{"question":"What should I bring to a year-end owner meeting?","answer":"Bring your year-end profit and loss statement and balance sheet, sales reports, payroll summaries, any tax notices, a list of owner pay and loans, and quotes for major purchases. Rough numbers are fine. If your books are not closed yet, bring your best draft and your CPA can help from there."},{"question":"Why hold the meeting in January?","answer":"The past year is still fresh and the next busy stretch has not begun. January also has deadlines, including Forms W-2 and 1099-NEC and the fourth-quarter estimated tax payment for many owners. Dates can shift, so confirm them on IRS.gov or with your CPA."},{"question":"How do owners think about salary versus distributions?","answer":"It depends on how the business is taxed. S corporation owners who work in the business generally need reasonable compensation through payroll, while partners often receive guaranteed payments and distributions. Sole proprietors take draws, which are not wages. Your CPA can explain how these rules apply to you."},{"question":"What makes a good business target?","answer":"A good target has a clear measure, a named owner, and a check-in date. Examples include profit margin, customer retention, or weeks of cash on hand. Five to seven targets is a manageable list, and a quarterly review helps keep each one active throughout the year."},{"question":"What should happen after the meeting?","answer":"Write every decision as a task with an owner and a due date, and send the list to everyone the same day. Then schedule quarterly check-ins with your CPA to review progress against your targets and adjust the plan as your business changes."}]
+date: 2026-12-29
 ---
 Running a business means making money decisions all year long, often on the fly. A quick chat about a bonus, an equipment purchase approved between meetings, an owner draw taken because the account looked healthy that week. Each choice makes sense on its own. Together, they shape your tax picture, your cash cushion, and how your next busy season feels. One structured meeting in January lets you look at all of it at once.
 
@@ -109,8 +109,6 @@ Then look at structure. Has ownership changed? Is a new partner joining, or is s
 ## Leave with a written action list
 
 The meeting works best when it ends with something written down. In the last 10 minutes, record every decision as a task with an owner and a date. Here is a sample:
-
-![Hand writing a checklist of tasks and due dates in a notebook beside a laptop](/content-assets/handwritten-action-list-notebook.jpg)
 
 | Action | Owner | Due |
 |---|---|---|
