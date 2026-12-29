@@ -16,6 +16,7 @@ secondary_keywords: ["owner compensation and distributions", "business partner a
 canonical_url: https://tkpartners.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "FAQPage"
 answer_block: "A year-end business owner meeting is a 90 minute to two hour session in January where owners and their CPA review last year's results, set measurable targets, discuss owner pay and distributions, and plan major purchases. It should end with a written action list that names an owner and a due date for every item."
+faq_block: [{"question":"How long should a year-end business owner meeting take?","answer":"Plan on 90 minutes to two hours. That leaves about 30 minutes for last year's results, 30 for targets, 30 for owner pay and major purchases, and 10 for the action list. If you have several partners or an entity change on the table, a second session can keep the conversation relaxed and thorough."},{"question":"Who should attend an annual business planning meeting?","answer":"Every owner and partner, your CPA, and any manager who influences spending. Keeping the group small helps the money conversation stay focused, while making sure the people who will carry out each decision hear it made. Anyone not at the table can receive the written action list afterward."},{"question":"What should I bring to a year-end owner meeting?","answer":"Bring your year-end profit and loss statement and balance sheet, sales reports, payroll summaries, any tax notices, a list of owner pay and loans, and quotes for major purchases. Rough numbers are fine. If your books are not closed yet, bring your best draft and your CPA can help from there."},{"question":"Why hold the meeting in January?","answer":"The past year is still fresh and the next busy stretch has not begun. January also has deadlines, including Forms W-2 and 1099-NEC and the fourth-quarter estimated tax payment for many owners. Dates can shift, so confirm them on IRS.gov or with your CPA."},{"question":"How do owners think about salary versus distributions?","answer":"It depends on how the business is taxed. S corporation owners who work in the business generally need reasonable compensation through payroll, while partners often receive guaranteed payments and distributions. Sole proprietors take draws, which are not wages. Your CPA can explain how these rules apply to you."},{"question":"What makes a good business target?","answer":"A good target has a clear measure, a named owner, and a check-in date. Examples include profit margin, customer retention, or weeks of cash on hand. Five to seven targets is a manageable list, and a quarterly review helps keep each one active throughout the year."},{"question":"What should happen after the meeting?","answer":"Write every decision as a task with an owner and a due date, and send the list to everyone the same day. Then schedule quarterly check-ins with your CPA to review progress against your targets and adjust the plan as your business changes."}]
 ---
 Running a business means making money decisions all year long, often on the fly. A quick chat about a bonus, an equipment purchase approved between meetings, an owner draw taken because the account looked healthy that week. Each choice makes sense on its own. Together, they shape your tax picture, your cash cushion, and how your next busy season feels. One structured meeting in January lets you look at all of it at once.
 
@@ -142,3 +143,27 @@ It depends on your entity. S corporation owners who work in the business general
 ## Book yours before busy season does
 
 If you would like a partner who brings the numbers, the tax perspective, and a gentle nudge on accountability, [reach out to our team](/contact). We will help you set the agenda, pull the reports, and leave the meeting with an action list that has a name and a date next to every item.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How long should a year-end business owner meeting take?**
+A: Plan on 90 minutes to two hours. That leaves about 30 minutes for last year's results, 30 for targets, 30 for owner pay and major purchases, and 10 for the action list. If you have several partners or an entity change on the table, a second session can keep the conversation relaxed and thorough.
+
+**Q: Who should attend an annual business planning meeting?**
+A: Every owner and partner, your CPA, and any manager who influences spending. Keeping the group small helps the money conversation stay focused, while making sure the people who will carry out each decision hear it made. Anyone not at the table can receive the written action list afterward.
+
+**Q: What should I bring to a year-end owner meeting?**
+A: Bring your year-end profit and loss statement and balance sheet, sales reports, payroll summaries, any tax notices, a list of owner pay and loans, and quotes for major purchases. Rough numbers are fine. If your books are not closed yet, bring your best draft and your CPA can help from there.
+
+**Q: Why hold the meeting in January?**
+A: The past year is still fresh and the next busy stretch has not begun. January also has deadlines, including Forms W-2 and 1099-NEC and the fourth-quarter estimated tax payment for many owners. Dates can shift, so confirm them on IRS.gov or with your CPA.
+
+**Q: How do owners think about salary versus distributions?**
+A: It depends on how the business is taxed. S corporation owners who work in the business generally need reasonable compensation through payroll, while partners often receive guaranteed payments and distributions. Sole proprietors take draws, which are not wages. Your CPA can explain how these rules apply to you.
+
+**Q: What makes a good business target?**
+A: A good target has a clear measure, a named owner, and a check-in date. Examples include profit margin, customer retention, or weeks of cash on hand. Five to seven targets is a manageable list, and a quarterly review helps keep each one active throughout the year.
+
+**Q: What should happen after the meeting?**
+A: Write every decision as a task with an owner and a due date, and send the list to everyone the same day. Then schedule quarterly check-ins with your CPA to review progress against your targets and adjust the plan as your business changes.
