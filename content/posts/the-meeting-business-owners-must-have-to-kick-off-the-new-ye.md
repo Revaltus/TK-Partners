@@ -1,5 +1,5 @@
 ---
-title: "Your January Year-End Owner Meeting Agenda"
+title: "Year-End Owner Meeting Agenda"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 date: 2026-12-28
 content_type: blog
@@ -9,7 +9,7 @@ image: winery-owners-planning-meeting-barrel-room.jpg
 image_alt: "Two business owners and an accountant reviewing reports together at a conference table"
 tags: ["Business planning", "Owner compensation", "Year-end planning", "Tax planning"]
 categories: [c-50e9ba, c-e34939]
-meta_title: "Year-End Business Owner Meeting Agenda | TK Partners"
+meta_title: "Year-End Owner Meeting Agenda | TK Partners"
 meta_description: "A simple year-end business owner meeting agenda: review last year, set measurable targets, discuss owner pay and distributions, and leave with an action list."
 target_keyword: "year-end business owner meeting"
 secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end planning meeting with your CPA"]
@@ -20,15 +20,15 @@ faq_block: [{"question":"How long should a year-end business owner meeting take?
 ---
 Running a business means making money decisions all year long, often on the fly. A quick chat about a bonus, an equipment purchase approved between meetings, an owner draw taken because the account looked healthy that week. Each choice makes sense on its own. Together, they shape your tax picture, your cash cushion, and how your next busy season feels. One structured meeting in January lets you look at all of it at once.
 
-This is the agenda our team likes to walk through with owners and their partners, plus what to bring so the time pays off.
+Here is an agenda our team likes to share with owners and their partners, plus what to bring so the time pays off.
 
-*This article is general information, not tax or legal advice. Your situation is unique, so please talk with your CPA before acting on anything here.*
+*The information here is general in nature and is not tax or legal advice. Every business is different, and rules change, so please talk with your CPA before acting on anything you read here.*
 
 ## Why January is a good time for this meeting
 
 The past year is fresh enough to remember, and the next busy stretch has not started yet. That gap on the calendar is the window you are looking for.
 
-January also comes with deadlines. Employers generally need to furnish and file Forms W-2 and 1099-NEC by January 31. The fourth-quarter estimated tax payment for owners who pay personally is generally due in mid-January. Exact dates can shift, so check the current calendar on [IRS.gov](https://www.irs.gov/businesses) or ask your CPA. Waiting until spring to talk about owner pay means some options, such as retirement plan design or a pay adjustment, may have narrowed.
+January also comes with deadlines. Employers generally need to furnish and file Forms W-2 and 1099-NEC by January 31, and when that date falls on a weekend or holiday, the due date generally moves to the next business day. The fourth-quarter estimated tax payment for owners who pay personally is generally due in mid-January. Exact dates can shift, so check the current calendar on [IRS.gov](https://www.irs.gov/businesses) or ask your CPA. Talking about owner pay earlier in the year can keep more options open, such as retirement plan design or a pay adjustment.
 
 The goal is not to do tax prep early. It is to make decisions on purpose, with real numbers, before busy season fills your calendar.
 
@@ -61,7 +61,7 @@ If something does not line up, it is usually a coding or timing question that is
 
 ## Part two: set targets you can check
 
-"Grow the business" is a wish. A target has a measure, an owner, and a check-in date. Pick five to seven and write them down. A workable list might look like this:
+A broad goal like "grow the business" becomes easier to act on when it has a measure, an owner, and a check-in date. Pick five to seven and write them down. A workable list might look like this:
 
 | Target | How we measure it | Who owns it | Check-in |
 |---|---|---|---|
@@ -71,13 +71,13 @@ If something does not line up, it is usually a coding or timing question that is
 | Cost control | Key cost per unit or per job | Department manager | Quarterly |
 | Owner pay plan | Agreed salary and distribution schedule | Owners and CPA | Twice a year |
 
-What matters most is the third column. A target without a name next to it tends to drift.
+The third column deserves special attention: a name next to each target makes follow-through easier.
 
 Then run one reality check: does your cash flow support these targets? A plan that calls for several large investments in the same year may need a financing conversation first.
 
 ## Part three: talk through owner pay and distributions
 
-This is the topic many owners put off, and it is easier when everyone has the same information in front of them. A good conversation here keeps everyone on the same page.
+Owner pay can feel like a sensitive topic, and the conversation goes more smoothly when everyone has the same information in front of them.
 
 Start with how the business is taxed, because that changes the rules:
 
@@ -85,15 +85,15 @@ Start with how the business is taxed, because that changes the rules:
 - **Partnership or multi-member LLC:** Partners may receive guaranteed payments for services and distributions for their share of profit. A partner's basis affects how distributions are treated for tax purposes.
 - **Sole proprietor or single-member LLC:** Draws are not wages, and tax is generally based on the business's net profit, not on the amount withdrawn.
 
-Here is a hypothetical. Two owners of an S corporation both work in the business full time. They agree on salaries, then look at the balance sheet and notice cash will be tight until customer payments arrive and a large purchase is planned for later in the year. They decide to schedule distributions in stages, tied to cash coming in. Everyone leaves knowing the plan, instead of making separate guesses.
+Here is a hypothetical example, not a real client story. Imagine two owners of an S corporation who both work in the business full time. They agree on salaries, then look at the balance sheet and see that cash will be tight until customer payments arrive and a large purchase is planned for later in the year. They decide to schedule distributions in stages, tied to cash coming in. Everyone leaves knowing the plan, instead of making separate guesses.
 
 While you are here, consider a few more questions:
 
 - Does each owner's pay reflect the role they play and the work they do?
 - Is anyone lending money to the business or borrowing from it, and is it documented?
-- Does your retirement plan fit your pay? Plan setup deadlines can be earlier than owners expect, so ask your CPA early.
+- Does your retirement plan fit your pay? Plan setup and contribution deadlines vary by plan type, so ask your CPA early.
 
-Our team helps owners with entity structuring and multi-year tax planning. Looking at pay across a few years, not just this year's tax bill, can help you avoid surprises down the road.
+Our team helps owners with entity structuring and multi-year tax planning. Looking at pay across a few years, not just this year's tax bill, can help you plan with more confidence.
 
 ## Part four: line up big purchases and structure questions
 
@@ -117,32 +117,18 @@ The meeting works best when it ends with something written down. In the last 10 
 | Action | Owner | Due |
 |---|---|---|
 | Finalize owner pay and update payroll | Owner and CPA | Late January |
-| Pay fourth-quarter estimated tax, if applicable | Each owner | Mid-January |
-| Furnish and file W-2s and 1099-NECs | Bookkeeper | January 31 |
+| Check the IRS calendar and pay fourth-quarter estimated tax, if applicable | Each owner | By the IRS due date |
+| Furnish and file W-2s and 1099-NECs | Bookkeeper | By the IRS due date |
 | Reconcile filed reports to the books | Bookkeeper | February |
 | Gather final quotes for major purchases | Manager | February |
 | Schedule distributions | Owners | As agreed |
 | Check in on targets | CPA and owners | Quarterly |
 
-The quarterly check-in matters most. A plan that gets revisited stays alive. A plan that is reviewed once can end up forgotten in a folder. Send the list to everyone the same day, so follow-up does not depend on anyone's memory.
-
-## Common Questions
-
-**How long should a year-end business owner meeting take?**
-
-Plan on 90 minutes to two hours. That gives you about 30 minutes for last year's results, 30 for targets, 30 for owner pay and purchases, and 10 for the action list. If you have multiple partners or an entity change on the table, schedule a second session instead of rushing.
-
-**Who should attend an annual business planning meeting for a winery?**
-
-Every owner and partner, your CPA, and any manager who controls spending, such as a winemaker or tasting room manager. Keep it under six people. Anyone who will carry out a decision should hear it made, but a crowded room slows the money conversation.
-
-**How do I decide between owner salary and distributions?**
-
-It depends on your entity. S corporation owners who work in the business generally need a reasonable salary before distributions, while partners often use guaranteed payments plus distributions limited by basis. Check cash first. Profit tied up in inventory is not available to distribute, so compare cash on hand against upcoming barrel, harvest, and payroll costs.
+Regular check-ins help the plan stay useful, and a quarterly review lets you adjust as your business changes. Send the list to everyone the same day, so follow-up does not depend on anyone's memory.
 
 ## Book yours before busy season does
 
-If you would like a partner who brings the numbers, the tax perspective, and a gentle nudge on accountability, [reach out to our team](/contact). We will help you set the agenda, pull the reports, and leave the meeting with an action list that has a name and a date next to every item.
+If you would like a supportive partner who brings the numbers and the tax perspective, [book a year-end planning meeting with our team](/contact). We will help you set the agenda, pull the reports, and leave the meeting with an action list that has a name and a date next to every item.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
