@@ -1,131 +1,129 @@
 ---
-title: "The year-end business owner meeting every Walla Walla winery needs"
+title: "Your January Year-End Owner Meeting Agenda"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 date: 2026-12-28
 content_type: blog
 author: "Kristal Hassler, CPA"
-excerpt: "One structured January meeting can settle owner pay, set checkable targets, and plan big purchases before harvest and busy season take over. Here is the agenda for Walla Walla winery owners."
+excerpt: "One structured January meeting can help you review last year, set measurable targets, talk through owner pay, and plan major purchases before busy season arrives. Here is a simple agenda."
 image: winery-owners-planning-meeting-barrel-room.jpg
-image_alt: "Two winery owners and an accountant reviewing reports at a table in a barrel room"
-tags: ["Winery planning", "Owner compensation", "Year-end planning", "Tax planning"]
+image_alt: "Two business owners and an accountant reviewing reports together at a conference table"
+tags: ["Business planning", "Owner compensation", "Year-end planning", "Tax planning"]
 categories: [c-50e9ba, c-e34939]
-meta_title: "Year-End Business Owner Meeting for Wineries | TK Partners"
-meta_description: "A year-end business owner meeting agenda for Walla Walla wineries: review vintages, set targets, settle owner pay and distributions, leave with an action list."
+meta_title: "Year-End Business Owner Meeting Agenda | TK Partners"
+meta_description: "A simple year-end business owner meeting agenda: review last year, set measurable targets, discuss owner pay and distributions, and leave with an action list."
 target_keyword: "year-end business owner meeting"
-secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end business owner meeting for wineries"]
+secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end planning meeting with your CPA"]
 canonical_url: https://tkpartners.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "FAQPage"
-answer_block: "A year-end business owner meeting is a 90 minute to two hour session in January where owners and their CPA review last year's results, set measurable targets, decide owner pay and distributions, and plan major purchases. For wineries, the review should be done by vintage and channel, and the meeting should end with a written action list with owners and due dates."
+answer_block: "A year-end business owner meeting is a 90 minute to two hour session in January where owners and their CPA review last year's results, set measurable targets, discuss owner pay and distributions, and plan major purchases. It should end with a written action list that names an owner and a due date for every item."
 ---
-Most winery owners in Walla Walla make their biggest money decisions in the hallway. A quick chat about a bonus before harvest, a bottling-line purchase approved at the tasting bar, a distribution check taken because the account looked healthy that week. Each choice seems fine alone. Together they decide your tax bill, your cash cushion, and whether next crush feels calm or tight. One structured meeting in January puts all of it on the table at once.
+Running a business means making money decisions all year long, often on the fly. A quick chat about a bonus, an equipment purchase approved between meetings, an owner draw taken because the account looked healthy that week. Each choice makes sense on its own. Together, they shape your tax picture, your cash cushion, and how your next busy season feels. One structured meeting in January lets you look at all of it at once.
 
-This is the agenda we'd walk through with a winery owner and any partners, and what to bring so the hour and a half pays for itself.
+This is the agenda our team likes to walk through with owners and their partners, plus what to bring so the time pays off.
 
-## Why January beats every other month for this meeting
+*This article is general information, not tax or legal advice. Your situation is unique, so please talk with your CPA before acting on anything here.*
 
-The last busy season is fresh enough to remember, and the next one has not started. Harvest is behind you, wine is resting in barrel, and the tasting room is in its quieter stretch before Spring Release weekend. That is the calendar gap you are looking for.
+## Why January is a good time for this meeting
 
-January also has hard dates attached. W-2s and 1099s are due January 31. The fourth-quarter estimated payment for owners who pay personally lands in mid-January. If you wait until March to discuss owner pay, the year you are trying to plan is already two months old, and some of your best options (retirement plan design, a salary adjustment, equipment timing) have narrowed.
+The past year is fresh enough to remember, and the next busy stretch has not started yet. That gap on the calendar is the window you are looking for.
 
-The point is not to do tax prep early. It is to make decisions on purpose, with real numbers, before busy season fills every free hour. If you have already worked through a [year-end bookkeeping clean-up](/resources/close-the-books-before-the-year-closes-the-year-end-clean-up), this meeting is where those tidy books get put to work.
+January also comes with deadlines. Employers generally need to furnish and file Forms W-2 and 1099-NEC by January 31. The fourth-quarter estimated tax payment for owners who pay personally is generally due in mid-January. Exact dates can shift, so check the current calendar on [IRS.gov](https://www.irs.gov/businesses) or ask your CPA. Waiting until spring to talk about owner pay means some options, such as retirement plan design or a pay adjustment, may have narrowed.
+
+The goal is not to do tax prep early. It is to make decisions on purpose, with real numbers, before busy season fills your calendar.
 
 ## Who sits at the table and what to bring
 
-Keep the group small: every owner or partner, your winemaker or general manager if they influence spending, and your CPA. A partner who skips the meeting is a partner who may disagree with the outcome in June.
+Keep the group small: every owner or partner, any manager who influences spending, and your CPA. When everyone hears a decision being made, everyone can carry it out.
 
 Bring these, even if they are rough:
 
-- Your year-end profit and loss and balance sheet, by month if possible
-- Cost of goods sold and ending inventory by vintage
-- Wine club and tasting room sales reports, plus distributor and wholesale totals
-- Your most recent federal alcohol excise tax filings and Washington State Liquor and Cannabis Board reports
-- A list of what you paid yourselves last year: salary, draws, distributions, health insurance, and any loans to or from the business
-- Quotes or wish lists for anything over $10,000, such as tanks, a press, a forklift, tasting room remodel, or a vehicle
+- Your year-end profit and loss statement and balance sheet, by month if possible
+- Sales reports by product, service, or customer group
+- Payroll summaries and any tax notices you received
+- A list of what owners were paid last year: salary, draws, distributions, health insurance, and any loans to or from the business
+- Quotes or wish lists for major purchases, such as equipment, vehicles, or a space remodel
 
-If the books are not closed yet, come anyway with the best draft. A 90 percent picture in January beats a perfect one in April.
+If the books are not closed yet, come anyway with your best draft. A working picture in January is far more useful than a perfect one later.
 
-## Part one: walk through last year by vintage, not just by total
+## Part one: walk through last year
 
-A winery's annual income statement can hide the story. Total revenue went up 12 percent, great. But which wines carried it? Which vintages are still sitting in inventory eating cash and storage space?
-
-![Rows of stacked oak wine barrels in a winery cellar representing aging inventory](/content-assets/wine-barrels-inventory-cellar.jpg)
+A single bottom-line number can hide the story. Revenue may have grown, but what drove it, and what is it costing you to keep it going?
 
 Spend the first 30 minutes on four questions:
 
-1. **Which vintages and labels made money?** Look at gross margin per case, not just cases sold. A $48 bottle that costs $19 to produce and sell is a different business than a $32 bottle costing $17.
-2. **Where is cash parked?** Say you hold $310,000 in bottled and barreled inventory. That is real value, but you cannot pay a distribution out of a barrel.
-3. **How did each channel perform?** Tasting room, wine club, wholesale, and online shipping each have different margins and different costs to serve.
-4. **Do the compliance reports match the books?** Production, sales, and excise tax figures should tie to your accounting. If they do not, you want to learn that in January, not during a notice.
+1. **What made money?** Look at profit by product, service, or customer group, not just total sales.
+2. **Where is cash tied up?** Inventory, unpaid invoices, and prepaid expenses all hold value, but none of them can cover payroll until they turn into cash.
+3. **How did each sales channel perform?** Different channels often carry different margins and different costs to serve.
+4. **Do your tax and regulatory reports match the books?** Figures filed with agencies should tie back to your accounting records. Finding a gap in January gives you time to sort it out calmly.
 
-This is where winery-specific bookkeeping earns its keep. Cost accounting across vintages and alcohol reporting are not things a generic bookkeeper sees every day, and a mismatch between your reports and your ledger is usually a coding problem that is easy to fix early. Our [winery accounting team](/wineries) works through these questions with owners as a normal part of the year.
+If something does not line up, it is usually a coding or timing question that is straightforward to resolve with your CPA.
 
 ## Part two: set targets you can check
 
-"Grow the business" is a wish. "Raise wine club retention from 78 to 85 percent" is a target. Pick five to seven numbers and write them down. For a Walla Walla winery, a workable list looks like this:
+"Grow the business" is a wish. A target has a measure, an owner, and a check-in date. Pick five to seven and write them down. A workable list might look like this:
 
-| Target | Last year | This year | Who owns it |
+| Target | How we measure it | Who owns it | Check-in |
 |---|---|---|---|
-| Gross margin on direct-to-consumer sales | 61% | 64% | Tasting room manager |
-| Wine club retention | 78% | 85% | Owner |
-| Average tasting room spend per visitor | $42 | $50 | Tasting room manager |
-| Cost per case, new vintage | $214 | $205 | Winemaker |
-| Cash reserve on hand | 6 weeks of expenses | 10 weeks | Owner and CPA |
-| Owner pay (total) | $140,000 | $160,000 | Owners and CPA |
+| Healthier profit margin | Gross margin from the monthly report | Operations lead | Quarterly |
+| Customer retention | Repeat customers or renewals | Owner | Quarterly |
+| Cash cushion | Weeks of expenses on hand | Owner and CPA | Quarterly |
+| Cost control | Key cost per unit or per job | Department manager | Quarterly |
+| Owner pay plan | Agreed salary and distribution schedule | Owners and CPA | Twice a year |
 
-Those figures are illustrations, so swap in your own. What matters is the last column. A target without a name next to it tends to drift. The [SBA's planning guidance](https://www.sba.gov/business-guide/plan-your-business) is a useful reference if you want to tie these numbers to a broader written plan.
+What matters most is the third column. A target without a name next to it tends to drift.
 
-Then run one reality check: does your cash flow support the targets? A plan that needs a new tasting room and a bigger barrel program in the same year may need a financing conversation first. Our piece on [cash flow as the heart of long-term business success](/resources/cash-flow-is-the-heart-of-long-term-business-success) shows how to map where cash gets stuck.
+Then run one reality check: does your cash flow support these targets? A plan that calls for several large investments in the same year may need a financing conversation first.
 
-## Part three: settle owner pay and distributions
+## Part three: talk through owner pay and distributions
 
-This is the agenda item owners avoid, and the one that most often causes friction. Settle it in the room, with the numbers in front of everyone.
+This is the topic many owners put off, and it is easier when everyone has the same information in front of them. A good conversation here keeps everyone on the same page.
 
 Start with how the business is taxed, because that changes the rules:
 
-- **S corporation:** Owners who work in the business generally need to be paid a reasonable W-2 salary before taking distributions. The [IRS small business resources](https://www.irs.gov/businesses/small-businesses-self-employed) explain the expectation, and your CPA should document how the number was reached.
-- **Partnership or multi-member LLC:** Partners may receive guaranteed payments for work and draws or distributions for profit share. Each partner's basis determines how much can come out tax-free.
-- **Sole proprietor or single-member LLC:** Draws are not wages, but your tax bill follows total profit, not what you withdrew.
+- **S corporation:** Owners who work in the business generally need to be paid reasonable compensation through payroll before receiving distributions. The [IRS business resources](https://www.irs.gov/businesses) explain the expectation, and your CPA can help document your approach.
+- **Partnership or multi-member LLC:** Partners may receive guaranteed payments for services and distributions for their share of profit. A partner's basis affects how distributions are treated for tax purposes.
+- **Sole proprietor or single-member LLC:** Draws are not wages, and tax is generally based on the business's net profit, not on the amount withdrawn.
 
-Here is a hypothetical. A two-owner winery taxed as an S corporation clears $240,000 in profit before owner pay. Each owner works full time, one in the cellar and one running sales and the tasting room. The owners agree on $75,000 salaries each, which leaves $90,000 for distributions. But the balance sheet shows cash is thin until wholesale invoices come in, and a $60,000 barrel purchase is planned for summer. The group decides to take $30,000 now, schedule $30,000 after the spring wine club shipment, and hold the rest until the barrel invoice is paid. Everyone leaves knowing the plan, instead of two owners making separate guesses.
+Here is a hypothetical. Two owners of an S corporation both work in the business full time. They agree on salaries, then look at the balance sheet and notice cash will be tight until customer payments arrive and a large purchase is planned for later in the year. They decide to schedule distributions in stages, tied to cash coming in. Everyone leaves knowing the plan, instead of making separate guesses.
 
-While you are here, ask three more questions:
+While you are here, consider a few more questions:
 
-- Are both owners paid fairly for the roles they play, and does the split match actual workload?
-- Is anyone loaning money to the business or borrowing from it, and is it documented?
-- Does your retirement plan setup fit your pay? Plan deadlines can be earlier than owners expect, as covered in our note on [401(k) decisions that happen in November](/resources/safe-harbor-safe-timing-why-your-401-k-decisions-happen-in-n).
+- Does each owner's pay reflect the role they play and the work they do?
+- Is anyone lending money to the business or borrowing from it, and is it documented?
+- Does your retirement plan fit your pay? Plan setup deadlines can be earlier than owners expect, so ask your CPA early.
 
-Erin Denney, CPA, our Tax Manager, works on exactly this kind of entity structuring and multi-year tax strategy for owner-operators. Pay set only for this year's tax bill can leave you with a mismatch two years out, so it helps to model a few years together.
+Our team helps owners with entity structuring and multi-year tax planning. Looking at pay across a few years, not just this year's tax bill, can help you avoid surprises down the road.
 
 ## Part four: line up big purchases and structure questions
 
-Wineries are capital-heavy. Tanks, presses, barrels, vineyard equipment, a refrigerated truck, and tasting room improvements all arrive in lumps. Discuss them before you buy, not after.
+Equipment, vehicles, technology, and space improvements often arrive in lumps. It helps to talk them through before you buy.
 
-For each purchase over your threshold, ask:
+For each major purchase, ask:
 
-- Is it a repair or a capital improvement? The tax treatment is different.
+- Is it a repair or a capital improvement? The tax treatment can differ.
 - Should it be bought outright, financed, or leased?
-- When in the year should it be placed in service?
-- What happens to cash if the purchase and the next harvest bill land in the same month?
+- When in the year will it be placed in service?
+- What happens to cash if this purchase and another large bill land in the same month?
 
-Then look at structure. Has the ownership changed? Did a new partner join, or is one planning to step back? Has revenue grown to the point where your current entity type no longer fits? These questions are far cheaper to answer in January than after a surprise at filing time. If you are weighing a structure change, our [business foundation services](/what-we-do/business-foundation-services) include entity type analysis for exactly that decision.
+Then look at structure. Has ownership changed? Is a new partner joining, or is someone planning to step back? Has the business grown in a way that makes you wonder whether your entity type still fits? January is a great time to explore those questions. If you are weighing a change, our [business foundation services](/what-we-do/business-foundation-services) include entity type analysis.
 
 ## Leave with a written action list
 
-The meeting only works if it ends with paper. In the last 10 minutes, write down every decision as a task with an owner and a date. Here is a sample:
+The meeting works best when it ends with something written down. In the last 10 minutes, record every decision as a task with an owner and a date. Here is a sample:
 
 ![Hand writing a checklist of tasks and due dates in a notebook beside a laptop](/content-assets/handwritten-action-list-notebook.jpg)
 
 | Action | Owner | Due |
 |---|---|---|
-| Finalize owner salaries and update payroll | Owner and CPA | Jan 20 |
-| Pay Q4 estimated tax if applicable | Each owner | Mid-January |
-| Send W-2s and 1099s | Bookkeeper | Jan 31 |
-| Reconcile excise tax and LCB reports to ledger | Bookkeeper and winemaker | Feb 15 |
-| Get final quotes for tank purchase | General manager | Feb 28 |
-| Schedule distribution after club shipment | Owners | April |
-| Quarterly check-in on targets | CPA | April, July, October |
+| Finalize owner pay and update payroll | Owner and CPA | Late January |
+| Pay fourth-quarter estimated tax, if applicable | Each owner | Mid-January |
+| Furnish and file W-2s and 1099-NECs | Bookkeeper | January 31 |
+| Reconcile filed reports to the books | Bookkeeper | February |
+| Gather final quotes for major purchases | Manager | February |
+| Schedule distributions | Owners | As agreed |
+| Check in on targets | CPA and owners | Quarterly |
 
-The quarterly check-in matters most. A plan that is reviewed three more times a year stays alive. A plan that is reviewed once becomes a folder. Send the list to everyone the same day, and have your CPA keep a copy so follow-up does not depend on anyone's memory.
+The quarterly check-in matters most. A plan that gets revisited stays alive. A plan that is reviewed once can end up forgotten in a folder. Send the list to everyone the same day, so follow-up does not depend on anyone's memory.
 
 ## Common Questions
 
