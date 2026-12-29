@@ -22,8 +22,6 @@ Running a business means making money decisions all year long, often on the fly.
 
 Here is an agenda our team likes to share with owners and their partners, plus what to bring so the time pays off.
 
-*The information here is general in nature and is not tax or legal advice. Every business is different, and rules change, so please talk with your CPA before acting on anything you read here.*
-
 ## Why January is a good time for this meeting
 
 The past year is fresh enough to remember, and the next busy stretch has not started yet. That gap on the calendar is the window you are looking for.
