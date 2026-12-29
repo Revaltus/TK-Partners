@@ -8,8 +8,8 @@ image: winery-owners-planning-meeting-barrel-room.jpg
 image_alt: "Two business owners and an accountant reviewing reports together at a conference table"
 tags: ["Business planning", "Owner compensation", "Year-end planning", "Tax planning"]
 categories: [c-e34939]
-meta_title: "Year-End Owner Meeting Agenda | TK Partners"
-meta_description: "A simple year-end business owner meeting agenda: review last year, set measurable targets, discuss owner pay and distributions, and leave with an action list."
+meta_title: "January Owner Meeting Agenda | TK Partners"
+meta_description: "A simple January business owner meeting agenda: review last year, set measurable targets, discuss owner pay and distributions, and leave with an action list."
 target_keyword: "year-end business owner meeting"
 secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end planning meeting with your CPA"]
 canonical_url: https://tkpartners.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
