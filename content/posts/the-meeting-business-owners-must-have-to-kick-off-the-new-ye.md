@@ -141,4 +141,4 @@ It depends on your entity. S corporation owners who work in the business general
 
 ## Book yours before busy season does
 
-If you would like a facilitator who brings the numbers, the tax implications, and a gentle nudge on accountability, [reach out to our Walla Walla team](/contact). We will help you set the agenda, pull the vintage-level reports, and leave the meeting with an action list that has your name, and a date, next to every item.
+If you would like a partner who brings the numbers, the tax perspective, and a gentle nudge on accountability, [reach out to our team](/contact). We will help you set the agenda, pull the reports, and leave the meeting with an action list that has a name and a date next to every item.
